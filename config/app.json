@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "SMOOTHVISION",
+  "packageName": "com.web2apk.smoothvisionzk20",
+  "orientation": "portrait",
+  "permissions": [
+    "camera",
+    "video",
+    "audio",
+    "file_manager"
+  ]
 }
